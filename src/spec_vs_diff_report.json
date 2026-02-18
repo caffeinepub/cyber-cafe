@@ -1,0 +1,73 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-18T12:20:06.417Z",
+  "summary": "Implements the requested single-page Cyber Cafe marketing site with header navigation, hero/about/services/pricing/gallery/contact sections, editable contact constants with a Google Maps link, and services/pricing rendered from in-code data. Theme styling is added via Tailwind CSS variables. However, the diff summary does not provide evidence that the required generated image assets were actually added under frontend/public/assets/generated. Several unrequested backend/auth/react-query utilities were also added.",
+  "missing_requirements": [
+    {
+      "id": "REQ-6",
+      "requirement": "Add generated images as static assets under frontend/public/assets/generated and use them on the site (logo in header/footer, hero background/illustration in the hero section, and gallery photos in the gallery section).",
+      "reason": "The code references the generated asset paths (e.g., /assets/generated/...), but the diff summary does not show any added files under frontend/public/assets/generated, and it notes that some added files were omitted due to limits, so asset presence cannot be verified from the provided evidence.",
+      "evidence": [
+        "frontend/src/components/site/SiteHeader.tsx",
+        "frontend/src/components/site/SiteFooter.tsx",
+        "frontend/src/components/site/sections/HeroSection.tsx",
+        "frontend/src/content/gallery.ts",
+        "<file-diff>: Omitted files due to limits: added=5"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Introduced Internet Identity authentication provider/hook infrastructure and actor creation logic despite authentication being a non-goal and not required for this marketing site.",
+      "reason": "BuildRequest explicitly lists user accounts/login as non-goals; no requirement requests adding authentication plumbing. The diff adds Internet Identity and actor hooks/providers anyway.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Added a backend canister stub (Motoko actor) even though the website is specified as a frontend marketing site with no database/auth requirements.",
+      "reason": "No requirements ask for backend changes or a canister; diff adds backend/main.mo.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Added social media icon links and a 'caffeine.ai' attribution link in the footer.",
+      "reason": "BuildRequest does not request social links or third-party attribution content.",
+      "evidence": [
+        "frontend/src/components/site/SiteFooter.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.66,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/site/SiteFooter.tsx",
+    "frontend/src/components/site/SiteHeader.tsx",
+    "frontend/src/components/site/SiteLayout.tsx",
+    "frontend/src/components/site/sections/AboutSection.tsx",
+    "frontend/src/components/site/sections/ContactSection.tsx",
+    "frontend/src/components/site/sections/GallerySection.tsx",
+    "frontend/src/components/site/sections/HeroSection.tsx",
+    "frontend/src/components/site/sections/PricingSection.tsx",
+    "frontend/src/components/site/sections/ServicesSection.tsx",
+    "frontend/src/content/contact.ts",
+    "frontend/src/content/gallery.ts",
+    "frontend/src/content/servicesPricing.ts",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

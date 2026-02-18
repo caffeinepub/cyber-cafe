@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a website for the user's shop (Cyber Cafe).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Square logo mark for “Cyber Cafe” with a clean modern tech-cafe style (cyber-cafe-logo.dim_512x512.png)\n- Wide hero background illustration with a modern cyber cafe interior vibe, subtle lighting, high contrast, no readable text (cyber-cafe-hero.dim_1920x1080.png)\n- Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-1.dim_1200x800.png)\n- Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-2.dim_1200x800.png)\n- Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-3.dim_1200x800.png)\n- Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-4.dim_1200x800.png)\n- Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-5.dim_1200x800.png)\n- Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-6.dim_1200x800.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-single-page-marketing-website-for-the-shop-named-cyber-cafe-with-clear-navigation-and-sections-for-hero-intro-about-services-pricing-photo-gallery-and-contact-information",
+      "title": "Create a responsive, single-page marketing website for the shop named “Cyber Cafe” with clear navigation and sections for: Hero/intro, About, Services, Pricing, Photo gallery, and Contact information.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-section-that-displays-shop-contact-details-phone-email-address-as-editable-constants-in-the-frontend-code-and-include-a-clickable-google-maps-link-not-an-embedded-map-requiring-location-services",
+      "title": "Add a Contact section that displays shop contact details (phone, email, address) as editable constants in the frontend code, and include a clickable Google Maps link (not an embedded map requiring location services).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-simple-services-pricing-presentation-cards-or-table-suitable-for-an-internet-cyber-cafe-e-g-pc-usage-printing-scanning-gaming-wi-fi-with-all-items-defined-in-a-frontend-data-structure-so-they-are-easy-to-edit",
+      "title": "Implement a simple Services + Pricing presentation (cards or table) suitable for an internet/cyber cafe (e.g., PC usage, printing, scanning, gaming, Wi‑Fi), with all items defined in a frontend data structure so they are easy to edit.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-choose-and-apply-one-coherent-visual-theme-for-cyber-cafe-across-the-entire-site-color-palette-typography-spacing-component-style-with-a-distinct-modern-tech-cafe-look-avoid-blue-purple-as-the-primary-pairing",
+      "title": "Choose and apply one coherent visual theme for “Cyber Cafe” across the entire site (color palette, typography, spacing, component style) with a distinct modern “tech cafe” look (avoid blue+purple as the primary pairing).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-photo-gallery-section-that-displays-a-small-grid-of-images-sourced-from-static-assets-in-the-frontend-no-backend-image-serving",
+      "title": "Add a Photo Gallery section that displays a small grid of images sourced from static assets in the frontend (no backend image serving).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-images-as-static-assets-under-frontend-public-assets-generated-and-use-them-on-the-site-logo-in-header-footer-hero-background-illustration-in-the-hero-section-and-gallery-photos-in-the-gallery-section",
+      "title": "Add generated images as static assets under frontend/public/assets/generated and use them on the site (logo in header/footer, hero background/illustration in the hero section, and gallery photos in the gallery section).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a website for the shop named \"Cyber Cafe\".",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Cyber Cafe",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

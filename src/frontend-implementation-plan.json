@@ -1,0 +1,183 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Cyber Cafe — Single-page marketing site (React + TypeScript)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a responsive single-page marketing layout with anchored navigation and sections (Hero, About, Services, Pricing, Gallery, Contact) referencing “Cyber Cafe”.",
+      "acceptanceCriteria": [
+        "Site renders correctly on mobile, tablet, and desktop widths",
+        "Top navigation links scroll to each section on the page",
+        "All section headings and body copy are in English and reference the shop name “Cyber Cafe”"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page layout composing all required sections (Hero, About, Services, Pricing, Gallery, Contact) and the top navigation with in-page anchor scrolling. Use shadcn-ui components (e.g., Button/Card equivalents) for consistent UI primitives where available; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/SiteHeader.tsx",
+          "operation": "create",
+          "description": "Implement a responsive header with logo + navigation links that scroll to section anchors. Use shadcn-ui components (e.g., Button) for navigation actions where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/SiteFooter.tsx",
+          "operation": "create",
+          "description": "Implement a footer that repeats key navigation links and includes branding text for “Cyber Cafe”. Use shadcn-ui components where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/sections/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create the About section component with English copy describing “Cyber Cafe” and responsive layout using Tailwind utility classes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add a Contact section with editable constants (phone/email/address) and an external Google Maps link.",
+      "acceptanceCriteria": [
+        "Contact section shows phone, email, and address",
+        "Phone and email are clickable (tel: and mailto:)",
+        "A “View on Google Maps” link opens Google Maps in a new tab using the configured address"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/contact.ts",
+          "operation": "create",
+          "description": "Define editable frontend constants for contact details (phone, email, address) and a helper for generating the Google Maps URL from the configured address."
+        },
+        {
+          "path": "frontend/src/components/site/sections/ContactSection.tsx",
+          "operation": "create",
+          "description": "Implement the Contact section UI rendering phone/email/address from the constants and include a “View on Google Maps” external link (opens in a new tab). Use shadcn-ui components (e.g., Button) for call-to-action styling where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Contact section into the single-page layout and ensure the header navigation scrolls to the Contact anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Present Services and Pricing using editable in-code data structures rendered as cards/table.",
+      "acceptanceCriteria": [
+        "At least 4 services are displayed with short descriptions",
+        "A pricing area is displayed with at least 3 price items",
+        "Services/prices are rendered from a single in-code data list (not hardcoded in JSX repeatedly)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/servicesPricing.ts",
+          "operation": "create",
+          "description": "Create a single TypeScript data source exporting services and pricing items (internet/cyber cafe appropriate: PC usage, printing, scanning, gaming, Wi‑Fi) for easy edits."
+        },
+        {
+          "path": "frontend/src/components/site/sections/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Render the Services list from the shared data source using a responsive card grid. Use shadcn-ui Card components where available; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/sections/PricingSection.tsx",
+          "operation": "create",
+          "description": "Render the Pricing list from the shared data source using cards or a simple table-like layout with consistent styling. Use shadcn-ui components where available; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire Services and Pricing sections into the single-page layout and ensure navigation anchors scroll correctly."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Apply a coherent modern “tech cafe” visual theme (consistent palette/typography/spacing; avoid blue+purple primary pairing).",
+      "acceptanceCriteria": [
+        "A consistent color palette and typography system is used across sections",
+        "Buttons, cards, and headings share consistent styling rules",
+        "Primary palette is not based on a blue+purple combination"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global styles and theme CSS variables (used by Tailwind/shadcn configuration) to establish a modern tech-cafe look (e.g., dark charcoal base with emerald/amber accents), ensuring the primary pairing is not blue+purple."
+        },
+        {
+          "path": "frontend/src/components/site/SiteLayout.tsx",
+          "operation": "create",
+          "description": "Create a shared layout wrapper to enforce consistent section spacing, max width, typography scale, and reusable section heading styles across the site."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap page content with the shared SiteLayout and align section components to the global theme so buttons/cards/headings follow consistent styling rules. Use shadcn-ui components where available; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a responsive Photo Gallery section that loads images from frontend static assets (no backend).",
+      "acceptanceCriteria": [
+        "Gallery displays a responsive grid of at least 6 images",
+        "Images are loaded from frontend static assets",
+        "Gallery layout adapts for mobile (1–2 columns) and desktop (3+ columns)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/site/sections/GallerySection.tsx",
+          "operation": "create",
+          "description": "Implement the Gallery section with a responsive image grid that adapts across breakpoints (mobile 1–2 columns, desktop 3+ columns) and uses only static asset image URLs from the frontend."
+        },
+        {
+          "path": "frontend/src/content/gallery.ts",
+          "operation": "create",
+          "description": "Define the gallery image list (at least 6) as a single in-code data structure referencing static assets under frontend/public (generated assets in the next requirement)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Gallery section into the single-page layout and ensure navigation anchors scroll correctly."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Use the required generated images as static assets (logo in header/footer, hero image in hero, and gallery images in gallery).",
+      "acceptanceCriteria": [
+        "Generated logo is visible in the header and footer",
+        "Generated hero image is visible in the hero section",
+        "Generated gallery images are used in the Gallery section and load without errors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/site/sections/HeroSection.tsx",
+          "operation": "create",
+          "description": "Implement the Hero section using the generated hero image as a background/illustration and include English intro copy for “Cyber Cafe”. Reference the static asset at frontend/public/assets/generated/cyber-cafe-hero.dim_1920x1080.png."
+        },
+        {
+          "path": "frontend/src/components/site/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Display the generated logo in the header and ensure it works responsively. Reference the static asset at frontend/public/assets/generated/cyber-cafe-logo.dim_512x512.png."
+        },
+        {
+          "path": "frontend/src/components/site/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Display the generated logo in the footer (plus shop name) for consistent branding. Reference the static asset at frontend/public/assets/generated/cyber-cafe-logo.dim_512x512.png."
+        },
+        {
+          "path": "frontend/src/content/gallery.ts",
+          "operation": "modify",
+          "description": "Update the gallery image list to use the required generated images: frontend/public/assets/generated/cyber-cafe-gallery-1.dim_1200x800.png, frontend/public/assets/generated/cyber-cafe-gallery-2.dim_1200x800.png, frontend/public/assets/generated/cyber-cafe-gallery-3.dim_1200x800.png, frontend/public/assets/generated/cyber-cafe-gallery-4.dim_1200x800.png, frontend/public/assets/generated/cyber-cafe-gallery-5.dim_1200x800.png, frontend/public/assets/generated/cyber-cafe-gallery-6.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Hero section into the single-page layout and ensure navigation anchors scroll correctly (including Hero/intro)."
+        }
+      ]
+    }
+  ]
+}

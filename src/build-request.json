@@ -1,0 +1,146 @@
+{
+  "kind": "build_request",
+  "title": "Create a marketing website for the shop “Cyber Cafe”",
+  "projectName": "Cyber Cafe",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive, single-page marketing website for the shop named “Cyber Cafe” with clear navigation and sections for: Hero/intro, About, Services, Pricing, Photo gallery, and Contact information.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "hi help me to creating wabsite for my shop shop name is cyber cafe"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site renders correctly on mobile, tablet, and desktop widths",
+        "Top navigation links scroll to each section on the page",
+        "All section headings and body copy are in English and reference the shop name “Cyber Cafe”"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a Contact section that displays shop contact details (phone, email, address) as editable constants in the frontend code, and include a clickable Google Maps link (not an embedded map requiring location services).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "hi help me to creating wabsite for my shop shop name is cyber cafe"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section shows phone, email, and address",
+        "Phone and email are clickable (tel: and mailto:)",
+        "A “View on Google Maps” link opens Google Maps in a new tab using the configured address"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement a simple Services + Pricing presentation (cards or table) suitable for an internet/cyber cafe (e.g., PC usage, printing, scanning, gaming, Wi‑Fi), with all items defined in a frontend data structure so they are easy to edit.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "hi help me to creating wabsite for my shop shop name is cyber cafe"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 4 services are displayed with short descriptions",
+        "A pricing area is displayed with at least 3 price items",
+        "Services/prices are rendered from a single in-code data list (not hardcoded in JSX repeatedly)"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Choose and apply one coherent visual theme for “Cyber Cafe” across the entire site (color palette, typography, spacing, component style) with a distinct modern “tech cafe” look (avoid blue+purple as the primary pairing).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A consistent color palette and typography system is used across sections",
+        "Buttons, cards, and headings share consistent styling rules",
+        "Primary palette is not based on a blue+purple combination"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a Photo Gallery section that displays a small grid of images sourced from static assets in the frontend (no backend image serving).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gallery displays a responsive grid of at least 6 images",
+        "Images are loaded from frontend static assets",
+        "Gallery layout adapts for mobile (1–2 columns) and desktop (3+ columns)"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add generated images as static assets under frontend/public/assets/generated and use them on the site (logo in header/footer, hero background/illustration in the hero section, and gallery photos in the gallery section).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated logo is visible in the header and footer",
+        "Generated hero image is visible in the hero section",
+        "Generated gallery images are used in the Gallery section and load without errors"
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend must be built with React + TypeScript using the existing template and compose (not modify) any read-only UI components under frontend/src/components/ui if present.",
+    "Do not introduce external databases or third-party authentication providers; use Internet Identity only if authentication is later required.",
+    "Do not add geolocation/GPS features; use a simple external Google Maps link for location."
+  ],
+  "nonGoals": [
+    "Online ordering, payments, or e-commerce checkout",
+    "User accounts, login, or loyalty program features",
+    "Real-time chat or support widgets",
+    "Admin dashboard/CMS for editing content",
+    "Map embedding that requires API keys or location services"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Square logo mark for “Cyber Cafe” with a clean modern tech-cafe style (cyber-cafe-logo.dim_512x512.png)",
+      "Wide hero background illustration with a modern cyber cafe interior vibe, subtle lighting, high contrast, no readable text (cyber-cafe-hero.dim_1920x1080.png)",
+      "Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-1.dim_1200x800.png)",
+      "Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-2.dim_1200x800.png)",
+      "Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-3.dim_1200x800.png)",
+      "Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-4.dim_1200x800.png)",
+      "Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-5.dim_1200x800.png)",
+      "Set of 6 photo-style images depicting cyber cafe scenes (PC stations, gaming corner, printing counter, cozy seating, keyboards/coffee, neon signage without readable text) (cyber-cafe-gallery-6.dim_1200x800.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [
+      "Create a website for a shop named Cyber Cafe"
+    ],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Use English for user-facing website text"
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring dark charcoal base with vibrant cyan primary and amber secondary accents for a modern tech-cafe aesthetic in both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom fonts (Inter, Space Grotesk), cyan/amber color palette, custom border radius, glow shadows, and fade-in animations.",
+  "frontend/src/content/contact.ts": "Contact information constants (phone, email, address) and helper function to generate Google Maps search URLs.",
+  "frontend/src/content/servicesPricing.ts": "Data structures defining 6 services (internet, PCs, gaming, printing, scanning, refreshments) and 6 pricing items with features for the cyber cafe.",
+  "frontend/src/content/gallery.ts": "Gallery image data structure referencing 6 generated static assets with descriptive alt text for accessibility.",
+  "frontend/src/components/site/SiteLayout.tsx": "Reusable layout components including SiteLayout wrapper, Section container with consistent spacing, and SectionHeader for standardized section titles.",
+  "frontend/src/components/site/SiteHeader.tsx": "Fixed header with logo, smooth-scrolling navigation, mobile menu, and scroll-based background blur effect.",
+  "frontend/src/components/site/SiteFooter.tsx": "Footer with branding, quick links, social media icons, copyright notice, and required caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/site/sections/HeroSection.tsx": "Full-screen hero section with background image, gradient overlay, headline, CTA buttons, and quick info badges.",
+  "frontend/src/components/site/sections/AboutSection.tsx": "About section featuring 4 key features (speed, community, security, quality) in a responsive grid with icons and descriptive text.",
+  "frontend/src/components/site/sections/ServicesSection.tsx": "Services section displaying 6 service cards in a responsive grid with icons, titles, and descriptions from the data source.",
+  "frontend/src/components/site/sections/PricingSection.tsx": "Pricing section showing 6 pricing items with prices, units, and feature lists in a responsive card grid.",
+  "frontend/src/components/site/sections/GallerySection.tsx": "Photo gallery section with 6 images in a responsive grid (1-3 columns) with hover effects and captions.",
+  "frontend/src/components/site/sections/ContactSection.tsx": "Contact section with clickable phone/email, address with Google Maps link, and hours of operation information.",
+  "frontend/src/App.tsx": "Main application component composing the single-page layout with header, all content sections (hero, about, services, pricing, gallery, contact), and footer.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks; currently empty as the static marketing site requires no backend data fetching."
+}

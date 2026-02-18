@@ -1,0 +1,129 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-single-page-marketing-website-for-the-shop-named-cyber-cafe-with-clear-navigation-and-sections-for-hero-intro-about-services-pricing-photo-gallery-and-contact-information",
+      "featureTitle": "Create a responsive, single-page marketing website for the shop named “Cyber Cafe” with clear navigation and sections for: Hero/intro, About, Services, Pricing, Photo gallery, and Contact information.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/SiteFooter.tsx",
+        "frontend/src/components/site/SiteHeader.tsx",
+        "frontend/src/components/site/sections/AboutSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-contact-section-that-displays-shop-contact-details-phone-email-address-as-editable-constants-in-the-frontend-code-and-include-a-clickable-google-maps-link-not-an-embedded-map-requiring-location-services",
+      "featureTitle": "Add a Contact section that displays shop contact details (phone, email, address) as editable constants in the frontend code, and include a clickable Google Maps link (not an embedded map requiring location services).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/sections/ContactSection.tsx",
+        "frontend/src/content/contact.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-simple-services-pricing-presentation-cards-or-table-suitable-for-an-internet-cyber-cafe-e-g-pc-usage-printing-scanning-gaming-wi-fi-with-all-items-defined-in-a-frontend-data-structure-so-they-are-easy-to-edit",
+      "featureTitle": "Implement a simple Services + Pricing presentation (cards or table) suitable for an internet/cyber cafe (e.g., PC usage, printing, scanning, gaming, Wi‑Fi), with all items defined in a frontend data structure so they are easy to edit.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/sections/PricingSection.tsx",
+        "frontend/src/components/site/sections/ServicesSection.tsx",
+        "frontend/src/content/servicesPricing.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-choose-and-apply-one-coherent-visual-theme-for-cyber-cafe-across-the-entire-site-color-palette-typography-spacing-component-style-with-a-distinct-modern-tech-cafe-look-avoid-blue-purple-as-the-primary-pairing",
+      "featureTitle": "Choose and apply one coherent visual theme for “Cyber Cafe” across the entire site (color palette, typography, spacing, component style) with a distinct modern “tech cafe” look (avoid blue+purple as the primary pairing).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/SiteLayout.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-photo-gallery-section-that-displays-a-small-grid-of-images-sourced-from-static-assets-in-the-frontend-no-backend-image-serving",
+      "featureTitle": "Add a Photo Gallery section that displays a small grid of images sourced from static assets in the frontend (no backend image serving).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/sections/GallerySection.tsx",
+        "frontend/src/content/gallery.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-generated-images-as-static-assets-under-frontend-public-assets-generated-and-use-them-on-the-site-logo-in-header-footer-hero-background-illustration-in-the-hero-section-and-gallery-photos-in-the-gallery-section",
+      "featureTitle": "Add generated images as static assets under frontend/public/assets/generated and use them on the site (logo in header/footer, hero background/illustration in the hero section, and gallery photos in the gallery section).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/SiteFooter.tsx",
+        "frontend/src/components/site/SiteHeader.tsx",
+        "frontend/src/components/site/sections/HeroSection.tsx",
+        "frontend/src/content/gallery.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
